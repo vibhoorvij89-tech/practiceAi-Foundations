@@ -1,0 +1,10 @@
+[
+  {
+    "role": "user",
+    "content": "/exit"
+  },
+  {
+    "role": "assistant",
+    "content": "bot_reply"
+  }
+]
