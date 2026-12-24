@@ -20,7 +20,7 @@ while True:
 
     command=user_input.lower()
     if command== "/exit":
-        print("Bot:No message recorded yet.")
+        print("Bot:Chat saved.Goodbye!")
         break
     elif command=="/history":
         if not chat_history:
@@ -35,13 +35,13 @@ while True:
             json.dump(chat_history,f,indent=2)
         print("Bot:History cleared.")
         continue
-# 2. Placeholder reply (you will connect a live LLM here on DAY 5 )
-bot_reply=f"I recorded your message :'{user_input}'"
-print(f"Bot:{bot_reply}")
-# 3 Append both truns to the list 
-chat_history.append({"role":"user","content":user_input})
-chat_history.append({"role":"assistant","content":"bot_reply"})
-# 4. Save immmediately to JSON
-with open(HISTORY_FILE,"w") as f:
-    json.dump(chat_history,f,indent=2)
+    # 2. Placeholder reply (you will connect a live LLM here on DAY 5 )
+    bot_reply=f"I recorded your message :'{user_input}'"
+    print(f"Bot:{bot_reply}")
+    # 3 Append both truns to the list 
+    chat_history.append({"role":"user","content":user_input})
+    chat_history.append({"role":"assistant","content":"bot_reply"})
+    # 4. Save immmediately to JSON
+    with open(HISTORY_FILE,"w") as f:
+        json.dump(chat_history,f,indent=2)
 
