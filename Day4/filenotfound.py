@@ -1,0 +1,11 @@
+# file not found error
+with open("student.txt","r") as file:
+    data=file.read()
+
+# Solution
+try:
+    with open("chat_history.json","r") as file:
+        print(file.read())
+    
+except FileNotFoundError:
+    print("File Not Found")

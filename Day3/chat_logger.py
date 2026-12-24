@@ -44,4 +44,3 @@ while True:
     # 4. Save immmediately to JSON
     with open(HISTORY_FILE,"w") as f:
         json.dump(chat_history,f,indent=2)
-
