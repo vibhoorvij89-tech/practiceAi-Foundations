@@ -1,7 +1,7 @@
 import os 
 from dotenv import load_dotenv
 from google import genai
-from chat_utils import clean_input,format_message,load_history,save_history
+from Day6.chat_utils import clean_input,format_message,load_history,save_history
 
 # 1. Load environment variables
 load_dotenv()

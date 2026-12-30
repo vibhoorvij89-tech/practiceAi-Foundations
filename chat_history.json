@@ -38,5 +38,61 @@
   {
     "role": "assistant",
     "content": "Hello! How can I help you today?"
+  },
+  {
+    "role": "user",
+    "content": "hello"
+  },
+  {
+    "role": "assistant",
+    "content": "[API Error]Could not get a response:401 UNAUTHENTICATED. {'error': {'code': 401, 'message': 'The bound service account is deleted or disabled. The service account bound to the API key must be active.', 'status': 'UNAUTHENTICATED', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'ACCOUNT_STATE_INVALID', 'metadata': {'service': 'generativelanguage.googleapis.com', 'method': 'google.ai.generativelanguage.v1.GenerativeService.GenerateContent'}}]}}"
+  },
+  {
+    "role": "user",
+    "content": "hello"
+  },
+  {
+    "role": "assistant",
+    "content": "[API Error]Could not get a response:401 UNAUTHENTICATED. {'error': {'code': 401, 'message': 'The bound service account is deleted or disabled. The service account bound to the API key must be active.', 'status': 'UNAUTHENTICATED', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'ACCOUNT_STATE_INVALID', 'metadata': {'service': 'generativelanguage.googleapis.com', 'method': 'google.ai.generativelanguage.v1.GenerativeService.GenerateContent'}}]}}"
+  },
+  {
+    "role": "user",
+    "content": "hello"
+  },
+  {
+    "role": "assistant",
+    "content": "[API Error]Could not get a response:401 UNAUTHENTICATED. {'error': {'code': 401, 'message': 'The bound service account is deleted or disabled. The service account bound to the API key must be active.', 'status': 'UNAUTHENTICATED', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'ACCOUNT_STATE_INVALID', 'metadata': {'service': 'generativelanguage.googleapis.com', 'method': 'google.ai.generativelanguage.v1.GenerativeService.GenerateContent'}}]}}"
+  },
+  {
+    "role": "user",
+    "content": "hello"
+  },
+  {
+    "role": "assistant",
+    "content": "[API Error]Could not get a response:401 UNAUTHENTICATED. {'error': {'code': 401, 'message': 'The bound service account is deleted or disabled. The service account bound to the API key must be active.', 'status': 'UNAUTHENTICATED', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'ACCOUNT_STATE_INVALID', 'metadata': {'service': 'generativelanguage.googleapis.com', 'method': 'google.ai.generativelanguage.v1.GenerativeService.GenerateContent'}}]}}"
+  },
+  {
+    "role": "user",
+    "content": "hello"
+  },
+  {
+    "role": "assistant",
+    "content": "[API Error]Could not get a response:401 UNAUTHENTICATED. {'error': {'code': 401, 'message': 'The bound service account is deleted or disabled. The service account bound to the API key must be active.', 'status': 'UNAUTHENTICATED', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'ACCOUNT_STATE_INVALID', 'metadata': {'service': 'generativelanguage.googleapis.com', 'method': 'google.ai.generativelanguage.v1.GenerativeService.GenerateContent'}}]}}"
+  },
+  {
+    "role": "user",
+    "content": "hello tell me about basic function of python"
+  },
+  {
+    "role": "assistant",
+    "content": "Hello! A **function** in Python is a reusable block of code that performs a specific task. Functions help make your code organized, clean, and efficient.\n\nHere is everything you need to know to get started:\n\n---\n\n### 1. Basic Structure\nYou define a function using the `def` keyword, followed by the function name, parentheses `()`, and a colon `:`.\n\n```python\ndef greet():\n    print(\"Hello! Welcome to Python.\")\n\n# Calling (running) the function\ngreet()\n```\n**Output:** `Hello! Welcome to Python.`\n\n---\n\n### 2. Passing Inputs (Parameters)\nYou can pass data into a function using parameters inside the parentheses.\n\n```python\ndef greet_person(name):\n    print(f\"Hello, {name}!\")\n\ngreet_person(\"Alice\")\ngreet_person(\"Bob\")\n```\n**Output:**  \n`Hello, Alice!`  \n`Hello, Bob!`\n\n---\n\n### 3. Returning Values (`return`)\nFunctions can send data back to the main program using the `return` keyword.\n\n```python\ndef add_numbers(a, b):\n    return a + b\n\n# Store the returned result in a variable\nresult = add_numbers(5, 3)\nprint(result) \n```\n**Output:** `8`\n\n---\n\n### 4. Built-in Functions\nPython also comes with many ready-to-use built-in functions, such as:\n* `print()` - displays output on the screen\n* `len()` - returns the length of an object (e.g., string or list)\n* `type()` - returns the data type of a variable\n\n---\n\n### Summary Checklist\n* **`def`**: Starts the function.\n* **Name**: Use descriptive names (e.g., `calculate_total`).\n* **Arguments/Parameters**: Inputs you pass inside `()`.\n* **`return`**: Sends the final output back.\n\nFeel free to ask if you'd like to try an exercise or learn about advanced function concepts!"
+  },
+  {
+    "role": "user",
+    "content": "now tell me about loops in python in 2 to 3 lines"
+  },
+  {
+    "role": "assistant",
+    "content": "Loops let you repeat a block of code automatically without writing it multiple times. Python has two main types: **`for` loops** (to iterate over a sequence like a list or range) and **`while` loops** (to repeat code as long as a condition is `True`)."
   }
 ]
